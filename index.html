@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container {
+        overflow: hidden;
+    }
+
+    .left strong {
+        font-size: 20px;
+    }
+
+    .border {
+        border: 1px solid black;
+        width: 100%;
+        height: 40px;
+        border-radius: 500px;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    .white {
+        background-color: white;
+        border: 1px solid grey;
+        border-radius: 10px;
+        width: 15px;
+        height: 15px;
+    }
+
+    .black {
+        background-color: black;
+        border: 1px solid grey;
+        border-radius: 10px;
+        width: 15px;
+        height: 15px;
+    }
+
+    .header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px;
+    }
+
+    .right {
+        display: flex;
+        gap: 20px;
+    }
+
+    .grid {
+        margin-top: 20px;
+        width: 300px;
+        height: 300px;
+        border-top: 1px solid black;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .center {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="left">
+                <strong>Google Fonts</strong>
+            </div>
+            <div class="right">
+                <span>Catalog</span>
+                <span>Featured</span>
+                <span>Articles</span>
+                <span>About</span>
+            </div>
+        </div>
+        <hr>
+        <div class="border">
+            <div class="font">
+                <span>Fonts</span>
+            </div>
+            <div class="ipt">
+                <input type="text" placeholder=" " class="inpt">
+            </div>
+            <div class="size">
+                <strong>32px</strong>
+            </div>
+            <div class="white-black">
+                <button class="white" id="white"></button>
+                <button class="black" id="black"></button>
+            </div>
+            <div class="spn">
+                <span>rearrange</span>
+            </div>
+            <div class="spn1">
+                <span>reload</span>
+            </div>
+        </div>
+        <div class="center">
+            <div class="grid">
+                <strong>Roboto</strong>
+                <span>Christian Robertson</span>
+                <p class="prg">Your Text</p>
+            </div>
+            <div class="grid">
+                <strong>Roboto</strong>
+                <span>Christian Robertson</span>
+                <p class="prg">Your Text</p>
+            </div>
+            <div class="grid">
+                <strong>Roboto</strong>
+                <span>Christian Robertson</span>
+                <p class="prg">Your Text</p>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="./script.js"></script>
+
+</html>
